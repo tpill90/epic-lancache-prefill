@@ -18,15 +18,14 @@ namespace EpicPrefill.CliCommands
 
         #region Cli Args
 
-        [CommandOption("all", Description = "Prefills all currently owned games", Converter = typeof(NullableBoolConverter))]
+        [CommandOption("all", Description = "Prefills all currently owned games")]
         public bool? DownloadAllOwnedGames { get; init; }
 
         [CommandOption("force", 'f',
-            Description = "Forces the prefill to always run, overrides the default behavior of only prefilling if a newer version is available.",
-            Converter = typeof(NullableBoolConverter))]
+            Description = "Forces the prefill to always run, overrides the default behavior of only prefilling if a newer version is available.")]
         public bool? Force { get; init; }
 
-        [CommandOption("verbose", Description = "Produces more detailed log output. Will output logs for games are already up to date.", Converter = typeof(NullableBoolConverter))]
+        [CommandOption("verbose", Description = "Produces more detailed log output. Will output logs for games are already up to date.")]
         public bool? Verbose
         {
             get => AppConfig.VerboseLogs;
@@ -40,8 +39,7 @@ namespace EpicPrefill.CliCommands
 
         [CommandOption("no-ansi",
             Description = "Application output will be in plain text.  " +
-                          "Should only be used if terminal does not support Ansi Escape sequences, or when redirecting output to a file.",
-            Converter = typeof(NullableBoolConverter))]
+                          "Should only be used if terminal does not support Ansi Escape sequences, or when redirecting output to a file.")]
         public bool? NoAnsiEscapeSequences { get; init; }
 
         #endregion
