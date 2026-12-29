@@ -8,8 +8,7 @@ namespace EpicPrefill.CliCommands
     {
         [CommandOption("no-ansi",
             Description = "Application output will be in plain text.  " +
-                          "Should only be used if terminal does not support Ansi Escape sequences, or when redirecting output to a file.",
-            Converter = typeof(NullableBoolConverter))]
+                          "Should only be used if terminal does not support Ansi Escape sequences, or when redirecting output to a file.")]
         public bool? NoAnsiEscapeSequences { get; init; }
 
         public async ValueTask ExecuteAsync(IConsole console)

@@ -5,7 +5,7 @@ namespace SteamPrefill.CliCommands
     [Command("clear-temp", Description = "Empties out temporary data, such as saved manifests, to free up disk space")]
     public sealed class ClearTempCommand : ICommand
     {
-        [CommandOption("yes", shortName: 'y', Description = "When specified, will clear the temp files without prompting.", Converter = typeof(NullableBoolConverter))]
+        [CommandOption("yes", shortName: 'y', Description = "When specified, will clear the temp files without prompting.")]
         public bool? AcceptPrompt { get; init; }
 
         public ValueTask ExecuteAsync(IConsole console)
